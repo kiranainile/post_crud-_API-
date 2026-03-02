@@ -1,0 +1,26 @@
+*{
+    padding: 0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+    background-size: cover;       
+    background-position: center;   
+    background-repeat: repeat;  
+}
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px #f34accda;
+    cursor: pointer;
+}
+.card{
+    background-color: aqua;
+}
+.card-header{
+    background-color: antiquewhite;
+}
